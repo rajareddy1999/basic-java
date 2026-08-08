@@ -30,6 +30,8 @@ class Main2 {
         System.out.println("Lowercase letters: " + Lower);      
         System.out.println("Digits: " + Digit);
         System.out.println("Special characters: " + Special);
+        System.out.println("raja reddy");
+
         sc.close();
     }
     
